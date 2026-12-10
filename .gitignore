@@ -1,0 +1,41 @@
+# ---------- Godot 4 ----------
+.godot/
+.import/
+*.translation
+export.cfg
+export_credentials.cfg
+export_presets.cfg
+*.tmp
+
+# Godot 4 C# / .NET
+.mono/
+data_*/
+mono_crash.*.json
+*.csproj.user
+
+# Godot exports
+builds/
+exports/
+*.pck
+*.apk
+*.aab
+*.exe
+*.x86_64
+
+# ---------- GDevelop ----------
+# Project .json files are source and ARE committed.
+# Export and build output is not.
+games/gdevelop/**/export/
+games/gdevelop/**/exports/
+games/gdevelop/**/dist/
+*.gdevelop-autosave
+*.autosave
+
+# ---------- General ----------
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+*.env
