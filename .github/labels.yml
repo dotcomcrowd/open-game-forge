@@ -1,0 +1,48 @@
+# Labels used for units in this repo.
+# This file is a list only. Labels are created by a maintainer, by hand or with a label sync tool.
+
+# Unit lifecycle
+- name: unit
+  color: "1d76db"
+  description: A scoped piece of work with agreed hours
+- name: proposed
+  color: "c5def5"
+  description: A unit proposal waiting for a maintainer
+- name: checked-out
+  color: "fbca04"
+  description: Someone is assigned and working on this unit
+- name: checked-in
+  color: "0e8a16"
+  description: A pull request for this unit is open for review
+- name: accepted
+  color: "5319e7"
+  description: The reviewer accepted the check-in
+- name: rework
+  color: "d93f0b"
+  description: The reviewer asked for changes before accepting
+
+# Agreed hours (one per unit, set by a maintainer at check-out)
+- name: "estimate:1"
+  color: "ededed"
+  description: Agreed at 1 hour
+- name: "estimate:2"
+  color: "ededed"
+  description: Agreed at 2 hours
+- name: "estimate:3"
+  color: "ededed"
+  description: Agreed at 3 hours
+- name: "estimate:4"
+  color: "ededed"
+  description: Agreed at 4 hours
+- name: "estimate:5"
+  color: "ededed"
+  description: Agreed at 5 hours
+- name: "estimate:6"
+  color: "ededed"
+  description: Agreed at 6 hours
+- name: "estimate:7"
+  color: "ededed"
+  description: Agreed at 7 hours
+- name: "estimate:8"
+  color: "ededed"
+  description: Agreed at 8 hours

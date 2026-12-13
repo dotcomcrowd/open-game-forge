@@ -1,0 +1,57 @@
+name: Unit
+description: A piece of work a maintainer has scoped, with agreed hours. Check it out by assigning yourself.
+title: "Unit: "
+labels: ["unit"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A unit is one piece of work with a clear finish line. Maintainers open units (or turn an accepted proposal into one).
+        To check out this unit, assign yourself to the issue. To check it in, open a pull request that says `Closes #<this issue number>`.
+
+        Contributions are tracked as Hearth points.
+
+        **Protecting minors:** use handles only. No names, ages, schools, locations, photos or contact details for anyone under 18.
+  - type: textarea
+    id: done
+    attributes:
+      label: What done looks like
+      description: A short checklist a reviewer can test against. Name the files or folders that will change.
+      placeholder: |
+        - A GDevelop project in `games/gdevelop/<name>/` that ...
+        - A README in that folder that explains ...
+    validations:
+      required: true
+  - type: dropdown
+    id: hours
+    attributes:
+      label: Agreed hours (filled by a maintainer)
+      description: Agreed with the contributor at check-out. Fixed once the unit is checked out. Match it with an `estimate:N` label.
+      options:
+        - "Not set yet"
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+        - "6"
+        - "7"
+        - "8"
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Reviewer handle
+      description: The GitHub handle of the person who will review the check-in, for example `@reviewer-handle`.
+      placeholder: "@reviewer-handle"
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Links, related units, or anything the contributor should know before starting.
+    validations:
+      required: false

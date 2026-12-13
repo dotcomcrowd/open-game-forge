@@ -1,0 +1,55 @@
+name: Unit proposal
+description: Suggest a piece of work you would like to do. A maintainer agrees the hours and turns it into a unit.
+title: "Proposal: "
+labels: ["proposed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for a lesson, a game, a fix or a doc? Propose it here. A maintainer will reply, agree the hours with you, and turn it into a unit you can check out.
+
+        Contributions are tracked as Hearth points. Points are awarded when the finished work is reviewed and accepted, not when it is proposed.
+
+        **Protecting minors:** use handles only. No names, ages, schools, locations, photos or contact details for anyone under 18.
+  - type: textarea
+    id: done
+    attributes:
+      label: What done looks like
+      description: What will exist when this is finished? A short checklist is best.
+      placeholder: |
+        - A new level for the Lab 101 game with ...
+        - A short note in the lesson README explaining ...
+    validations:
+      required: true
+  - type: dropdown
+    id: hours
+    attributes:
+      label: Proposed hours
+      description: Your honest guess. A maintainer may suggest a different number before it becomes a unit.
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+        - "6"
+        - "7"
+        - "8"
+        - "More than 8 (please split it into smaller proposals)"
+    validations:
+      required: true
+  - type: input
+    id: proposed-by
+    attributes:
+      label: Proposed by (handle)
+      description: Your GitHub handle. Kids should use a handle, not a real name.
+      placeholder: "@your-handle"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: Optional. Who will use this, and what will they be able to do?
+    validations:
+      required: false
