@@ -31,7 +31,7 @@ Kids are encouraged to drive first.
 - [ ] Install the GDevelop desktop app, or check that the web editor opens in your browser. A GDevelop account is not needed for this lab.
 - [ ] Open GDevelop and create a new empty project to confirm it works.
 - [ ] Test Zoom screen sharing, and if possible use a second screen or device so you can watch the host and build at the same time.
-- [ ] Get the starter assets: a player, a star, a hazard, and a background. Any free sprites work. GDevelop's built-in asset store has free packs, and the host will share the pack used in the session.
+- [ ] Get the starter assets: a player, a star, a hazard, and a background. The [Lab 101 starter folder](../../games/gdevelop/lab-101-collect-stars/) has simple placeholder art made for this lab, plus the plan for the scene and its events. Any free sprites work too, including the free packs in GDevelop's built-in asset store.
 - [ ] Optional: a notepad for game ideas.
 
 ## Lesson outline (build steps)
